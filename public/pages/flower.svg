@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500">
+<g stroke="#222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round">
+<path class="region" d="M250 215 C205 165 155 205 190 250 C130 270 150 335 215 320 C220 390 280 390 285 320 C350 340 370 275 310 250 C345 200 295 165 250 215Z"/>
+<circle class="region" cx="250" cy="260" r="48"/>
+<path class="region" d="M245 305 Q245 375 235 440 L265 440 Q255 375 255 305Z"/>
+<path class="region" d="M245 365 Q175 315 135 365 Q165 420 245 390Z"/>
+<path class="region" d="M255 395 Q325 335 375 375 Q350 430 255 420Z"/>
+<path class="region" d="M90 440 Q250 420 410 440 L410 475 L90 475Z"/>
+</g></svg>
