@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500">
+<g stroke="#222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round">
+<path class="region" d="M75 285 L105 205 Q115 180 150 180 L330 180 Q355 180 375 210 L425 285 L445 300 L445 375 L55 375 L55 310Z"/>
+<path class="region" d="M145 205 L325 205 L365 275 L105 275Z"/>
+<path class="region" d="M70 300 L430 300 L430 350 L70 350Z"/>
+<circle class="region" cx="145" cy="370" r="42"/>
+<circle class="region" cx="355" cy="370" r="42"/>
+<path class="region" d="M65 315 L105 315 L105 345 L65 345Z"/>
+<path class="region" d="M395 315 L435 315 L435 345 L395 345Z"/>
+<path d="M190 205 L190 275 M285 205 L285 275" fill="none"/>
+</g></svg>
